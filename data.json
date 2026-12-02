@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-02T12:48:00",
+ "nacteno": "2026-12-02T12:54:00",
  "stav": "Teď se učí: Level 5 Unit 20",
  "jednotka": 20,
  "jednotek": 22,
@@ -269,6 +269,60 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-02",
+   "od": "12:00",
+   "ucitel": "Betty B",
+   "tema": "Záhada v sídle Maplewood (minulý průběhový čas s „when“)",
+   "cz": "Betty B žákyni chválí za skvělou práci. Učily se slovíčka k vyšetřování (lupa, důkaz, zápisník) a místa v domě (knihovna, půda, schodiště). Žákyně používala minulý průběhový a prostý čas se slovem „when“ – např. „We were climbing the staircase when the step creaked“ (Stoupali jsme po schodech, když vrzl schod) – a vyprávěla tak tajemný příběh. Odpovídala i na otázky, co může být za zamčenými dveřmi nebo v sametovém váčku.",
+   "doporuceni": "Příště budou pokračovat v minulém průběhovém a prostém čase s „when“ při popisu nalezení tajného vzkazu v deníku, např. „I was cleaning my bookshelf when I found an old diary with a secret note inside.“ Cílem je mluvit nahlas přesně, plynule a sebevědomě.",
+   "slova": [
+    [
+     "magnifying glass",
+     "lupa"
+    ],
+    [
+     "evidence",
+     "důkaz"
+    ],
+    [
+     "notebook",
+     "zápisník"
+    ],
+    [
+     "library",
+     "knihovna"
+    ],
+    [
+     "attic",
+     "půda"
+    ],
+    [
+     "staircase",
+     "schodiště"
+    ],
+    [
+     "creak",
+     "vrzat"
+    ],
+    [
+     "diary",
+     "deník"
+    ],
+    [
+     "locked",
+     "zamčený"
+    ],
+    [
+     "velvet",
+     "samet"
+    ],
+    [
+     "clue",
+     "stopa, vodítko"
+    ]
+   ]
+  },
   {
    "datum": "2026-11-30",
    "od": "08:00",
