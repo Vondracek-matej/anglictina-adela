@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-02T12:54:00",
+ "nacteno": "2026-12-02T13:25:00",
  "stav": "Teď se učí: Level 5 Unit 20",
  "jednotka": 20,
  "jednotek": 22,
@@ -272,6 +272,56 @@
   {
    "datum": "2026-12-02",
    "od": "12:00",
+   "ucitel": "Sandy",
+   "tema": "Tajemství špionů (nepřímá řeč)",
+   "cz": "Sandy žákyni chválí za skvělou práci a nápady. Učily se slovíčka tajných agentů (podezřelý, úkryt, převlek, zaslechnout, utéct, heslo) a procvičovaly nepřímou řeč – Žákyně převyprávěla, co dělali podezřelí v pondělí a co viděli svědci v laboratoři. Povídaly si o špionských pomůckách (pero s mizícím inkoustem, UV světlo), o tom, co musí dobrý špion umět, a luštily tajné zprávy Caesarovou šifrou.",
+   "doporuceni": "Dál procvičovat nepřímou řeč a hlídat posun času: „I saw a suspect“ → „She said she had seen a suspect.“ Nová slovíčka používat v celých větách („The spy used a disguise to enter the hideout without being noticed.“) a odpovídat delšími větami s vysvětlením – místo „UV lights are useful“ říct „UV lights are useful because they help spies discover hidden messages.“",
+   "slova": [
+    [
+     "suspect",
+     "podezřelý"
+    ],
+    [
+     "hideout",
+     "úkryt"
+    ],
+    [
+     "disguise",
+     "převlek"
+    ],
+    [
+     "overhear",
+     "zaslechnout"
+    ],
+    [
+     "escape",
+     "utéct"
+    ],
+    [
+     "password",
+     "heslo"
+    ],
+    [
+     "eyewitness",
+     "očitý svědek"
+    ],
+    [
+     "gadget",
+     "pomůcka, vychytávka"
+    ],
+    [
+     "disappearing ink",
+     "mizící inkoust"
+    ],
+    [
+     "spy",
+     "špion"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-12-02",
+   "od": "10:00",
    "ucitel": "Betty B",
    "tema": "Záhada v sídle Maplewood (minulý průběhový čas s „when“)",
    "cz": "Betty B žákyni chválí za skvělou práci. Učily se slovíčka k vyšetřování (lupa, důkaz, zápisník) a místa v domě (knihovna, půda, schodiště). Žákyně používala minulý průběhový a prostý čas se slovem „when“ – např. „We were climbing the staircase when the step creaked“ (Stoupali jsme po schodech, když vrzl schod) – a vyprávěla tak tajemný příběh. Odpovídala i na otázky, co může být za zamčenými dveřmi nebo v sametovém váčku.",
