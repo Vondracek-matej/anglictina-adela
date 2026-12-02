@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-02T14:10:00",
+ "nacteno": "2026-12-02T14:25:00",
  "stav": "Teď se učí: Level 5 Unit 20",
  "jednotka": 20,
  "jednotek": 22,
@@ -253,6 +253,11 @@
    "Sandy"
   ],
   [
+   "2027-02-18",
+   "13:30",
+   "Margs"
+  ],
+  [
    "2027-02-19",
    "08:30",
    "Sandy"
@@ -274,6 +279,44 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-02",
+   "od": "12:00",
+   "ucitel": "Sandy",
+   "tema": "Tajemství špionů – dokončení a volná konverzace",
+   "cz": "Sandy píše, že s žákyní dokončily lekci o špionech a pak si volně povídaly o koníčcích a o místě, kde Žákyně bydlí. Žákyně se pěkně zapojila, sdílela své nápady, pozorně poslouchala a odpovídala na otázky.",
+   "doporuceni": "Mluvit delšími větami: místo „I like dancing“ říct „I like dancing because it is fun, and I do it with my friends.“ Při popisu bydliště přidat podrobnosti („I live in a big city. There are many shops, parks and restaurants near my home.“), používat slova jako exciting, relaxing, crowded, peaceful, beautiful, ptát se zpátky („What do you like doing in your free time?“) a odpovídat celou větou („I usually go shopping or meet my friends at the weekend.“).",
+   "slova": [
+    [
+     "hobby",
+     "koníček"
+    ],
+    [
+     "exciting",
+     "vzrušující"
+    ],
+    [
+     "relaxing",
+     "uklidňující"
+    ],
+    [
+     "crowded",
+     "přeplněný"
+    ],
+    [
+     "peaceful",
+     "klidný"
+    ],
+    [
+     "beautiful",
+     "krásný"
+    ],
+    [
+     "free time",
+     "volný čas"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-02",
    "od": "12:00",
