@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-04T19:26:48",
+ "nacteno": "2026-12-05T09:27:23",
  "stav": "Teď se učí: Level 5 Unit 20",
  "jednotka": 20,
  "jednotek": 22,
@@ -269,6 +269,44 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-04",
+   "od": "10:30",
+   "ucitel": "Betty B",
+   "tema": "Ztracené město Atlantida (legenda, ruiny)",
+   "cz": "Betty B žákyni pochválila za skvělou práci. Procvičila slova ruins, island a earthquake k legendě o Atlantidě a slova treasure, discovery a map. Při hádání, co se městu stalo, použila „might have“.",
+   "doporuceni": "Zapamatovat si slova: ruins (ruiny), earthquake (zemětřesení), treasure (poklad), discovery (objev), map (mapa), legend (legenda). Příště: „could have“ a „should have“, např. „We could have taken the faster train.“ nebo „She should have brought her umbrella.“ Mluvit nahlas, přesně a sebejistě.",
+   "slova": [
+    [
+     "ruins",
+     "ruiny"
+    ],
+    [
+     "island",
+     "ostrov (s se nečte)"
+    ],
+    [
+     "earthquake",
+     "zemětřesení"
+    ],
+    [
+     "treasure",
+     "poklad"
+    ],
+    [
+     "discovery",
+     "objev"
+    ],
+    [
+     "map",
+     "mapa"
+    ],
+    [
+     "legend",
+     "legenda"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-03",
    "od": "09:00",
