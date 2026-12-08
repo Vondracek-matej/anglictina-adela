@@ -1,5 +1,5 @@
 {
- "nacteno": "2026-12-07T09:22:25",
+ "nacteno": "2026-12-08T10:59:02",
  "stav": "Teď se učí: Level 5 Unit 20",
  "jednotka": 20,
  "jednotek": 22,
@@ -264,6 +264,40 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-07",
+   "od": "12:00",
+   "ucitel": "Sandy",
+   "tema": "A disastrous holiday – cestování a předminulý čas",
+   "cz": "Sandy žákyni chválí za zapojení a nápady. Učily se slova o cestování (flight, sightseeing, tour guide, ticket, suitcase, passport), předminulý čas na vysvětlení, proč se na dovolené něco pokazilo, a luštily křížovku o dovolené.",
+   "doporuceni": "Používat nová slova ve větách („Our tour guide showed us around the city.“). Předminulý čas: had + minulé příčestí („I missed my flight because I had arrived late.“). Odpovídat delšími větami a vysvětlit, co se stalo a proč.",
+   "slova": [
+    [
+     "flight",
+     "let (letadlem)"
+    ],
+    [
+     "sightseeing",
+     "prohlídka památek"
+    ],
+    [
+     "tour guide",
+     "průvodce"
+    ],
+    [
+     "ticket",
+     "lístek, jízdenka"
+    ],
+    [
+     "suitcase",
+     "kufr"
+    ],
+    [
+     "passport",
+     "pas"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-04",
    "od": "10:30",
