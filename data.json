@@ -1,17 +1,12 @@
 {
- "nacteno": "2026-12-08T10:59:02",
- "stav": "Teď se učí: Level 5 Unit 20",
- "jednotka": 20,
- "jednotek": 22,
- "dalsi": "World Day Lessons",
- "slovicek": 1045,
+ "nacteno": "2026-12-11T16:24:20",
+ "stav": "Teď se učí: Virtual Explorer",
+ "jednotka": 1,
+ "jednotek": 29,
+ "dalsi": "Virtual Explorer 2",
+ "slovicek": 1089,
  "ukoly": 1,
  "lekce": [
-  [
-   "2026-12-11",
-   "12:30",
-   "Sandy"
-  ],
   [
    "2026-12-14",
    "12:00",
@@ -29,13 +24,18 @@
   ],
   [
    "2026-12-17",
-   "11:00",
-   "Tali"
+   "12:30",
+   "Sav"
   ],
   [
    "2026-12-18",
    "11:30",
    "Sav"
+  ],
+  [
+   "2026-12-18",
+   "12:30",
+   "Sandy"
   ],
   [
    "2026-12-20",
@@ -244,6 +244,11 @@
   ],
   [
    "2027-02-23",
+   "11:00",
+   "Sandy"
+  ],
+  [
+   "2027-03-02",
    "11:00",
    "Sandy"
   ]
