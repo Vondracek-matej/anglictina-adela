@@ -1,17 +1,12 @@
 {
- "nacteno": "2026-12-17T10:12:43",
- "stav": "Teď se učí: Virtual Explorer",
+ "nacteno": "2026-12-17T10:57:35",
+ "stav": "Teď se učí: Virtual Explorer 2",
  "jednotka": 1,
  "jednotek": 29,
  "dalsi": "Virtual Explorer 2",
- "slovicek": 1121,
+ "slovicek": 1130,
  "ukoly": 1,
  "lekce": [
-  [
-   "2026-12-17",
-   "10:30",
-   "Meg L"
-  ],
   [
    "2026-12-18",
    "11:30",
@@ -239,6 +234,44 @@
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-17",
+   "od": "10:30",
+   "ucitel": "Meg L",
+   "tema": "VE Lesson 8 - The Inca Trail to Machu Picchu",
+   "cz": "Žákyně se dnes vydala do Peru: poznala Inckou stezku k Machu Picchu. Procvičila souvětí se spojkami a slovní zásobu k turistice (co si vzít na výlet). Popsala kemp Llulluchapampa a Machu Picchu z 360° obrázku. Učitelka se s ní moc těšila na společné hodině.",
+   "doporuceni": "Procvičit spojky and, but, so ve větách o tom, co máš rád a nemáš rád (I enjoy swimming and cycling. / I enjoy being outdoors, but I don't like hiking. / It was scorching hot, so we stayed indoors.). Vytvořit vlastní věty s těmito třemi spojkami.",
+   "slova": [
+    [
+     "viewpoint",
+     "vyhlídka, místo s výhledem"
+    ],
+    [
+     "scorching",
+     "velmi horký, pálivý"
+    ],
+    [
+     "mindset",
+     "způsob myšlení, postoj"
+    ],
+    [
+     "a breeze",
+     "hračka, velmi snadné"
+    ],
+    [
+     "lingo",
+     "hovorový jazyk, žargon"
+    ],
+    [
+     "terrain",
+     "terén, povrch"
+    ],
+    [
+     "terraces",
+     "terasy"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-16",
    "od": "12:30",
