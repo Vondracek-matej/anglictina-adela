@@ -1,16 +1,16 @@
 {
- "nacteno": "2026-12-11T16:24:20",
+ "nacteno": "2026-12-17T08:55:25",
  "stav": "Teď se učí: Virtual Explorer",
  "jednotka": 1,
  "jednotek": 29,
  "dalsi": "Virtual Explorer 2",
- "slovicek": 1089,
+ "slovicek": 1121,
  "ukoly": 1,
  "lekce": [
   [
    "2026-12-17",
-   "12:30",
-   "Sav"
+   "10:30",
+   "Meg L"
   ],
   [
    "2026-12-18",
@@ -21,11 +21,6 @@
    "2026-12-18",
    "12:30",
    "Sandy"
-  ],
-  [
-   "2026-12-20",
-   "12:30",
-   "Betty B"
   ],
   [
    "2026-12-21",
@@ -236,9 +231,66 @@
    "2027-03-02",
    "11:00",
    "Sandy"
+  ],
+  [
+   "2027-03-09",
+   "11:00",
+   "Sandy"
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-16",
+   "od": "12:30",
+   "ucitel": "Sandy",
+   "tema": "VE Lesson 7 - Using Your Time Wisely: Gap Year",
+   "cz": "Žákyně se učila o možnostech po škole, hlavně o „gap year“ (rok volna na cestování a práci před dalším studiem). Poslechla si rozhovor o přihlášce do takového programu a pěkně odpověděla na otázky. Na konci byly technické potíže, takže se nestihly rozloučit.",
+   "doporuceni": "Procvičit výhody a nevýhody gap year – vysvětlit obě strany a zdůvodnit je.",
+   "slova": [
+    [
+     "gap year",
+     "rok volna (mezi školami)"
+    ],
+    [
+     "opportunity",
+     "příležitost"
+    ],
+    [
+     "advantage",
+     "výhoda"
+    ],
+    [
+     "disadvantage",
+     "nevýhoda"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "od": "11:00",
+   "ucitel": "Sandy",
+   "tema": "VE Lesson 6 - Computers & programming",
+   "cz": "Žákyně byla ten den u Sandy podruhé. Učily se o počítačích od minulosti po dnešek, mluvila o zařízeních s počítačem, prohlížela si 360° obrázek ve VR, řekla, k čemu sloužil první počítač Colossus, vymyslela vlastní aplikaci a mluvila o práci programátora. Použila i pokročilá slovíčka.",
+   "doporuceni": "Popsat doma 3 elektronická zařízení a k čemu je používá. Odpovídat celými 3–4 větami. Ke každému novému slovu napsat větu (programmer, software, device, application). Představit rodině svou vymyšlenou aplikaci.",
+   "slova": [
+    [
+     "programmer",
+     "programátor"
+    ],
+    [
+     "software",
+     "software, programy"
+    ],
+    [
+     "device",
+     "zařízení"
+    ],
+    [
+     "application",
+     "aplikace"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-07",
    "od": "12:00",
