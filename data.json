@@ -1,10 +1,10 @@
 {
- "nacteno": "2026-12-17T19:57:24",
+ "nacteno": "2026-12-23T10:52:32",
  "stav": "Teď se učí: Virtual Explorer 2",
- "jednotka": 1,
+ "jednotka": 2,
  "jednotek": 29,
- "dalsi": "Virtual Explorer 2",
- "slovicek": 1130,
+ "dalsi": "Virtual Explorer 3",
+ "slovicek": 1151,
  "ukoly": 1,
  "lekce": [
   [
@@ -211,9 +211,68 @@
    "2027-03-09",
    "11:00",
    "Sandy"
+  ],
+  [
+   "2027-03-16",
+   "11:00",
+   "Sandy"
   ]
  ],
  "zpravy": [
+  {
+   "datum": "2026-12-21",
+   "od": "10:30",
+   "ucitel": "Meg L",
+   "tema": "Virtual Explorer 11 – Starověká Čína",
+   "cz": "Žákyně se vydala do starověké Číny, nejstarší civilizace, která dodnes existuje. Skvěle zvládla úkoly na porozumění a s nadšením mluvila o velkých čínských vynálezech, písmu a tradičních dracích. Probrali Terakotovou armádu, prvního čínského císaře Čchin Š’-chuang-tiho a Velkou čínskou zeď, kterou viděla ve 360° pohledu. Učitelku potěšilo, jak zajímavě říkala svoje názory.",
+   "doporuceni": "Projít si nová slovíčka z lekce a zkusit s každým říct vlastní větu. Používat je, když říkáš svůj názor.",
+   "slova": [
+    [
+     "civilisation",
+     "civilizace"
+    ],
+    [
+     "originate",
+     "pocházet, vzniknout"
+    ],
+    [
+     "emperor",
+     "císař"
+    ],
+    [
+     "tomb",
+     "hrobka"
+    ],
+    [
+     "excavate",
+     "vykopat, odkrýt (při vykopávkách)"
+    ],
+    [
+     "afterlife",
+     "posmrtný život"
+    ],
+    [
+     "dynasty",
+     "dynastie"
+    ],
+    [
+     "reign",
+     "vláda, období vlády"
+    ],
+    [
+     "currency",
+     "měna"
+    ],
+    [
+     "greedy",
+     "chamtivý"
+    ],
+    [
+     "aggressive",
+     "agresivní, útočný"
+    ]
+   ]
+  },
   {
    "datum": "2026-12-17",
    "od": "10:30",
